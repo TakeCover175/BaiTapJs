@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bài tập JS Buổi 2–3</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="container">
+    <h1>Bài tập JavaScript – Buổi 2–3</h1>
+    <p>Ôn tập: biến, toán tử ++/--, function, DOM, sự kiện click.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Câu 1: Tìm đáp án cho a, b</h2>
+      <p class="assumption">
+        Giả định sửa lỗi gõ: <code>att</code> → <code>a++</code>. Biểu thức dùng để tính:
+        <code>b = a++ * 2 - b-- + -a;</code>
+      </p>
+      <button id="btnC1">Tính Câu 1</button>
+      <pre id="outC1" class="output"></pre>
+      <details>
+        <summary>Mô hình 3 khối</summary>
+        <ul>
+          <li><strong>Input:</strong> a = 10, b = 20</li>
+          <li><strong>Process:</strong> áp dụng hậu/tăng giảm: <code>a++</code>, <code>b--</code>; gán công thức.</li>
+          <li><strong>Output:</strong> giá trị cuối cùng của a, b; kèm diễn giải từng bước.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Câu 2: Tìm đáp án cho a, b, c, d và biến <code>tong</code></h2>
+      <p class="assumption">
+        Giả định sửa lỗi gõ: <code>at+</code> → <code>a++</code>, <code>dt+</code> → <code>d++</code>.
+      </p>
+      <button id="btnC2">Tính Câu 2</button>
+      <pre id="outC2" class="output"></pre>
+      <details>
+        <summary>Mô hình 3 khối</summary>
+        <ul>
+          <li><strong>Input:</strong> a = 5, b = 10, c = 15, d = 20</li>
+          <li><strong>Process:</strong> Thực thi lần lượt 3 dòng gán với ++/--.</li>
+          <li><strong>Output:</strong> a, b, c, d, tong cuối cùng + diễn giải.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Câu 3: Tìm đáp án cho a, b, c</h2>
+      <button id="btnC3">Tính Câu 3</button>
+      <pre id="outC3" class="output"></pre>
+      <details>
+        <summary>Mô hình 3 khối</summary>
+        <ul>
+          <li><strong>Input:</strong> a = 5, b = 6</li>
+          <li><strong>Process:</strong> Thực thi 4 dòng gán liên tiếp, lưu ý tiền/hậu tố ++/--.</li>
+          <li><strong>Output:</strong> a, b, c sau mỗi bước và cuối cùng.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Bài 4: Tính lương nhân viên</h2>
+      <p>Lương 1 ngày: <strong>100000</strong> (đồng)</p>
+      <label>Số ngày làm việc:
+        <input type="number" id="days" min="0" value="0" />
+      </label>
+      <button id="btnSalary">Tính lương</button>
+      <pre id="outSalary" class="output"></pre>
+      <details>
+        <summary>Mô hình 3 khối</summary>
+        <ul>
+          <li><strong>Input:</strong> số ngày làm (number)</li>
+          <li><strong>Process:</strong> lương = 100000 × ngày</li>
+          <li><strong>Output:</strong> lương định dạng tiền VNĐ</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Bài 5: Tính điểm trung bình 5 số</h2>
+      <p>Nhập 5 số thực (có thể dùng dấu phẩy):</p>
+      <div class="grid">
+        <input type="number" step="any" class="avg" placeholder="Số 1"/>
+        <input type="number" step="any" class="avg" placeholder="Số 2"/>
+        <input type="number" step="any" class="avg" placeholder="Số 3"/>
+        <input type="number" step="any" class="avg" placeholder="Số 4"/>
+        <input type="number" step="any" class="avg" placeholder="Số 5"/>
+      </div>
+      <button id="btnAvg">Tính trung bình</button>
+      <pre id="outAvg" class="output"></pre>
+      <details>
+        <summary>Mô hình 3 khối</summary>
+        <ul>
+          <li><strong>Input:</strong> 5 số thực</li>
+          <li><strong>Process:</strong> TB = (x1 + x2 + x3 + x4 + x5) / 5</li>
+          <li><strong>Output:</strong> giá trị trung bình (số thực)</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>© Bài tập tổng hợp – JS cơ bản</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
